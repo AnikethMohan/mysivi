@@ -19,7 +19,12 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           scaffoldBackgroundColor: Colors.white,
-          appBarTheme: AppBarTheme(backgroundColor: Colors.white),
+          appBarTheme: AppBarTheme(
+            backgroundColor: Colors.white,
+            shape: Border(
+              bottom: BorderSide(color: Colors.grey[300]!, width: 1.0),
+            ),
+          ),
         ),
         home: HomePage(),
       ),

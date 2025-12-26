@@ -6,20 +6,22 @@ class UserAvatar extends StatelessWidget {
   const UserAvatar({
     super.key,
     required this.avatarInitial,
-    this.isActive = true,
+    this.isActive = false,
     this.gradient = AppColors.profileGradient,
+    this.diameter = 35,
   });
   final String avatarInitial;
   final bool isActive;
   final List<Color> gradient;
+  final double diameter;
 
   @override
   Widget build(BuildContext context) {
     return Stack(
       children: [
         Container(
-          height: 40.h,
-          width: 40.w,
+          height: diameter.h,
+          width: diameter.w,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
             gradient: LinearGradient(
@@ -31,10 +33,7 @@ class UserAvatar extends StatelessWidget {
           child: Center(
             child: Text(
               avatarInitial,
-              style: TextStyle(
-                color: Colors.white,
-                fontWeight: FontWeight.bold,
-              ),
+              style: TextStyle(color: Colors.white, fontSize: 14),
             ),
           ),
         ),

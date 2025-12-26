@@ -35,9 +35,7 @@ class _HomePageState extends State<HomePage>
           return <Widget>[
             SliverAppBar(
               surfaceTintColor: Colors.transparent,
-              shape: Border(
-                bottom: BorderSide(color: Colors.grey[300]!, width: 1.0),
-              ),
+
               title: Container(
                 height: 45,
                 width: 230.w,
