@@ -38,7 +38,7 @@ class _HomePageState extends State<HomePage>
 
               title: Container(
                 height: 45,
-                width: 230.w,
+                width: 240.w,
                 padding: EdgeInsets.all(4),
                 decoration: BoxDecoration(
                   color: Colors.grey[300],

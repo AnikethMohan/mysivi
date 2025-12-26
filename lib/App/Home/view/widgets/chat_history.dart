@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:my_sivi/App/Chat/view/chat_page.dart';
 import 'package:my_sivi/Common/colors/app_colors.dart';
 import 'package:my_sivi/Common/widgets/user_avatar.dart';
 import 'package:my_sivi/App/Home/controller/home_page_controller.dart';
@@ -28,8 +29,9 @@ class _ChatHistoryState extends State<ChatHistory>
           final user = sc.chatUser[index];
           var mintAgo = Random(index).nextInt(10);
           return ListTile(
+            onTap: () => Get.to((() => ChatPage(userName: user))),
             leading: UserAvatar(
-              avatarInitial: user[0].toUpperCase(),
+              avatarInitial: user,
               isActive: false,
               gradient: [
                 Color(0xff5ac46f),

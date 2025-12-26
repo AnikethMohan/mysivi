@@ -27,18 +27,17 @@ class _UserListState extends State<UserList>
         itemBuilder: (context, index) {
           final user = sc.chatUser[index];
           bool isActive = Random(index).nextBool();
-          return InkWell(
-            onTap: () => Get.to((() => ChatPage())),
-            child: ListTile(
-              leading: UserAvatar(
-                avatarInitial: user[0].toUpperCase(),
-                isActive: isActive,
-              ),
-              title: Text(user.capitalizeFirst ?? user),
-              subtitle: Text(
-                isActive ? 'Online' : 'Seen few minutes ago',
-                style: TextStyle(fontSize: 12.sp, color: Colors.grey[700]),
-              ),
+          return ListTile(
+            onTap: () =>
+                Get.to((() => ChatPage(userName: user, isActive: isActive))),
+            leading: UserAvatar(
+              avatarInitial: user[0].toUpperCase(),
+              isActive: isActive,
+            ),
+            title: Text(user.capitalizeFirst ?? user),
+            subtitle: Text(
+              isActive ? 'Online' : 'Seen few minutes ago',
+              style: TextStyle(fontSize: 12.sp, color: Colors.grey[700]),
             ),
           );
         },

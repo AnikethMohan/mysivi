@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/utils.dart';
 import 'package:my_sivi/Common/colors/app_colors.dart';
 
 class UserAvatar extends StatelessWidget {
@@ -17,6 +18,7 @@ class UserAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    var initial = avatarInitial[0].capitalize;
     return Stack(
       children: [
         Container(
@@ -32,7 +34,7 @@ class UserAvatar extends StatelessWidget {
           ),
           child: Center(
             child: Text(
-              avatarInitial,
+              initial ?? '',
               style: TextStyle(color: Colors.white, fontSize: 14),
             ),
           ),
